@@ -1,0 +1,185 @@
+{
+ "patients": 18000,
+ "staff_accounts": 52,
+ "employed": 46,
+ "leavers": 5,
+ "appointments": 3168,
+ "days_open": 26,
+ "visits_per_day": 121.84615384615384,
+ "lab_results": 844,
+ "month_revenue": 1388900,
+ "annualised": 16666800,
+ "avg_fee": 438.41540404040404,
+ "events": 25015,
+ "legit": 24943,
+ "misuse": 72,
+ "legit_denied_new": 73,
+ "legit_denied_base": 0,
+ "false_denial_rate": 0.0029266728140159566,
+ "misuse_ok_base": 72,
+ "misuse_ok_new": 7,
+ "mis": {
+  "snooping": {
+   "n": 40,
+   "base_allowed": 40,
+   "new_allowed": 7
+  },
+  "stolen account login": {
+   "n": 4,
+   "base_allowed": 4,
+   "new_allowed": 0
+  },
+  "lab tamper": {
+   "n": 6,
+   "base_allowed": 6,
+   "new_allowed": 0
+  },
+  "cross-clinic": {
+   "n": 8,
+   "base_allowed": 8,
+   "new_allowed": 0
+  },
+  "refund fraud": {
+   "n": 5,
+   "base_allowed": 5,
+   "new_allowed": 0
+  },
+  "admin abuse": {
+   "n": 3,
+   "base_allowed": 3,
+   "new_allowed": 0
+  },
+  "leaver account": {
+   "n": 6,
+   "base_allowed": 6,
+   "new_allowed": 0
+  }
+ },
+ "den_by": {
+  "cover": [
+   47,
+   47
+  ],
+  "float nurse": [
+   16,
+   16
+  ],
+  "mfa expired": [
+   10,
+   10
+  ]
+ },
+ "K": {
+  "k1_base": 0,
+  "k2_base": 0,
+  "k2_after": 100,
+  "k3_base_median_days": 59,
+  "k3_after_days": 1,
+  "stale_accounts_found": 6,
+  "k5_base": 40,
+  "k5_after": 0,
+  "shares": 420,
+  "breakglass_events": 7,
+  "breakglass_allowed": 7
+ },
+ "cmp": {
+  "R1": [
+   "MFA reduces frequency 80%, access review adds 15%, awareness 25% (combined 87%)",
+   1.0
+  ],
+  "R4": [
+   "MFA 30% + review 50% (combined 65%)",
+   1.0
+  ],
+  "R5": [
+   "review 60% + awareness 10% (combined 64%)",
+   0.825
+  ],
+  "R10": [
+   "not simulated",
+   null
+  ]
+ },
+ "stress": [
+  {
+   "p_enf": 0,
+   "ale_before": 605700.0,
+   "ale_after": 174197.5,
+   "reduction": 431502.5,
+   "best": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "same": true
+  },
+  {
+   "p_enf": 0.1,
+   "ale_before": 740700.0,
+   "ale_after": 224635.0,
+   "reduction": 516065.0,
+   "best": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "same": true
+  },
+  {
+   "p_enf": 0.25,
+   "ale_before": 943200.0,
+   "ale_after": 300291.25,
+   "reduction": 642908.75,
+   "best": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "same": true
+  },
+  {
+   "p_enf": 0.5,
+   "ale_before": 1280700.0,
+   "ale_after": 426385.0,
+   "reduction": 854315.0,
+   "best": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "same": true
+  }
+ ],
+ "half": {
+  "scale": 0.5,
+  "after": 359208.28125,
+  "reduction": 246491.71875,
+  "rosi": 7.216390625,
+  "best": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7"
+  ],
+  "same": true
+ }
+}

@@ -1,0 +1,39 @@
+timestamp,source,user,source_ip,event,detail,result
+2026-12-10 18:41:05,CMS,rec.nadia,10.20.1.14,LOGIN,Dokki reception PC-03,SUCCESS
+2026-12-10 19:02:44,CMS,rec.nadia,10.20.1.14,LOGOUT,,SUCCESS
+2026-12-10 19:15:09,CMS,dr.amira,10.20.1.31,LOGIN,Dokki doctor room 2,SUCCESS
+2026-12-10 19:48:20,CMS,dr.amira,10.20.1.31,LOGOUT,,SUCCESS
+2026-12-11 02:09:10,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:09:27,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:09:44,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:10:01,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:10:18,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:10:35,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:10:52,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:11:09,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:11:26,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:11:43,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:12:00,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:12:17,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:12:34,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:12:51,CMS,rec.nadia,198.51.100.77,LOGIN,password guessing,FAILED
+2026-12-11 02:14:03,CMS,rec.nadia,203.0.113.45,LOGIN,"new device, new country",SUCCESS
+2026-12-11 02:15:40,CMS,rec.nadia,203.0.113.45,VIEW,patient list screen,SUCCESS
+2026-12-11 02:19:12,CMS,rec.nadia,203.0.113.45,EXPORT,patients.csv 1340 records,SUCCESS
+2026-12-11 02:31:05,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 1 (about 26 files),SUCCESS
+2026-12-11 02:32:12,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 2 (about 26 files),SUCCESS
+2026-12-11 02:33:19,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 3 (about 26 files),SUCCESS
+2026-12-11 02:34:26,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 4 (about 26 files),SUCCESS
+2026-12-11 02:35:33,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 5 (about 26 files),SUCCESS
+2026-12-11 02:36:40,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 6 (about 26 files),SUCCESS
+2026-12-11 02:37:47,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 7 (about 26 files),SUCCESS
+2026-12-11 02:38:54,CMS,rec.nadia,203.0.113.45,DOWNLOAD,lab result PDF batch 8 (about 26 files),SUCCESS
+2026-12-11 02:42:18,CMS,rec.nadia,203.0.113.45,PASSWORD_CHANGE,password changed by session,SUCCESS
+2026-12-11 02:45:02,CMS,rec.nadia,203.0.113.45,LOGOUT,,SUCCESS
+2026-12-11 08:05:12,CMS,rec.nadia,10.20.1.14,LOGIN,"legitimate user, old password",FAILED
+2026-12-11 08:06:40,CMS,rec.nadia,10.20.1.14,LOGIN,"legitimate user, old password",FAILED
+2026-12-11 08:20:00,HELPDESK,rec.nadia,-,PHONE_CALL,Nadia reports she cannot log in,LOGGED
+2026-12-11 08:30:00,CMS,it.karim,10.20.1.5,LOG_REVIEW,IT sees export + new-country login,INCIDENT DECLARED
+2026-12-11 08:38:25,CMS,it.karim,10.20.1.5,ACCOUNT_DISABLE,"rec.nadia disabled, sessions revoked",SUCCESS
+2026-12-11 08:41:10,FIREWALL,it.karim,10.20.1.1,BLOCK_IP,203.0.113.45 and 198.51.100.77 blocked,SUCCESS
+2026-12-11 09:10:00,CMS,it.karim,10.20.1.5,PASSWORD_RESET,"front-desk accounts reset, MFA enforced",SUCCESS

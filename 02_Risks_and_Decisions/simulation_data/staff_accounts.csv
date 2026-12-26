@@ -1,0 +1,53 @@
+user,name,role,clinic,employment,end_date,last_login,status_today,mfa_today,status_after,mfa_after
+doc.fatma0,Hassan Lotfy,Doctor,Dokki,employed,,2026-11-29,active,False,active,True
+doc.islam1,Adel Taha,Doctor,Dokki,employed,,2026-11-29,active,False,active,True
+doc.laila2,Dalia Habib,Doctor,Dokki,employed,,2026-11-29,active,False,active,True
+doc.ali3,Fatma Taha,Doctor,Dokki,employed,,2026-12-01,active,False,active,True
+doc.tarek4,Omar Eid,Doctor,Dokki,employed,,2026-12-01,active,False,active,True
+doc.fatma5,Dina Morsi,Doctor,Dokki,employed,,2026-11-30,active,False,active,True
+doc.nour6,Nadia Lotfy,Doctor,Dokki,employed,,2026-11-29,active,False,active,True
+doc.mona7,Mahmoud Radwan,Doctor,Dokki,employed,,2026-11-29,active,False,active,True
+doc.tarek8,Mariam Fathy,Doctor,Haram,employed,,2026-11-29,active,False,active,True
+doc.mohamed9,Rania Shaker,Doctor,Haram,employed,,2026-11-30,active,False,active,True
+doc.khaled10,Nadia Samir,Doctor,Haram,employed,,2026-11-29,active,False,active,True
+doc.hossam11,Aya Lotfy,Doctor,Haram,employed,,2026-11-29,active,False,active,True
+doc.sara12,Laila Abdelaziz,Doctor,Haram,employed,,2026-11-30,active,False,active,True
+doc.nadia13,Laila Hassan,Doctor,Haram,employed,,2026-11-29,active,False,active,True
+nur.tamer14,Mohamed Lotfy,Nurse,Dokki,employed,,2026-11-29,active,False,active,True
+nur.nada15,Ramy Habib,Nurse,Dokki,employed,,2026-12-01,active,False,active,True
+nur.islam16,Hala Eid,Nurse,Dokki,employed,,2026-11-29,active,False,active,True
+nur.mariam17,Reem Radwan,Nurse,Dokki,employed,,2026-11-30,active,False,active,True
+nur.hanan18,Laila Habib,Nurse,Dokki,employed,,2026-11-30,active,False,active,True
+nur.hany19,Salma Abdelaziz,Nurse,Dokki,employed,,2026-12-01,active,False,active,True
+nur.walid20,Adel Eid,Nurse,Dokki,employed,,2026-11-29,active,False,active,True
+nur.hala21,Dina Abdelaziz,Nurse,Haram,employed,,2026-11-29,active,False,active,True
+nur.salma22,Laila Habib,Nurse,Haram,employed,,2026-11-30,active,False,active,True
+nur.tarek23,Sherif Eid,Nurse,Haram,employed,,2026-12-01,active,False,active,True
+nur.nadia24,Reem Eid,Nurse,Haram,employed,,2026-12-01,active,False,active,True
+nur.yasmin25,Nour Abdelaziz,Nurse,Haram,employed,,2026-11-30,active,False,active,True
+rec.karim26,Dina Attia,Receptionist,Dokki,employed,,2026-12-01,active,False,active,True
+rec.ahmed27,Nour Hassan,Receptionist,Dokki,employed,,2026-11-30,active,False,active,True
+rec.nada28,Karim Gaber,Receptionist,Dokki,employed,,2026-12-01,active,False,active,True
+rec.mariam29,Tamer Shaker,Receptionist,Haram,employed,,2026-12-01,active,False,active,True
+rec.fatma30,Tarek Samir,Receptionist,Haram,employed,,2026-11-30,active,False,active,True
+rec.mariam31,Hossam Habib,Receptionist,Haram,employed,,2026-11-29,active,False,active,True
+lab.esraa32,Hassan Farouk,Lab Technician,Dokki,employed,,2026-12-01,active,False,active,True
+lab.sherif33,Amira Samir,Lab Technician,Dokki,employed,,2026-11-30,active,False,active,True
+lab.amira34,Amira Lotfy,Lab Technician,Dokki,employed,,2026-12-01,active,False,active,True
+lab.ahmed35,Hala Morsi,Lab Technician,Dokki,employed,,2026-12-01,active,False,active,True
+lab.nour36,Amr Hassan,Lab Technician,Dokki,employed,,2026-12-01,active,False,active,True
+fin.fatma37,Salma Eid,Finance Officer,Dokki,employed,,2026-11-30,active,False,active,True
+fin.rania38,Islam Samir,Finance Officer,Dokki,employed,,2026-11-29,active,False,active,True
+fin.walid39,Tarek Lotfy,Finance Officer,Haram,employed,,2026-12-01,active,False,active,True
+it.nada40,Yasmin Eid,IT Administrator,Dokki,employed,,2026-11-29,active,False,active,True
+it.youssef41,Mostafa Morsi,IT Administrator,Dokki,employed,,2026-12-01,active,False,active,True
+cli.amr42,Mohamed Radwan,Clinic Manager,Dokki,employed,,2026-12-01,active,False,active,True
+cli.hany43,Hanan Hassan,Clinic Manager,Haram,employed,,2026-12-01,active,False,active,True
+own.aya44,Youssef Nasser,Owner,Dokki,employed,,2026-11-29,active,False,active,True
+ope.amira45,Tamer Attia,Operations Manager,Dokki,employed,,2026-11-29,active,False,active,True
+lab.left0,Hany Farouk,Lab Technician,Dokki,left,2026-07-25,2026-07-30,active,False,disabled,False
+rec.left1,Hanan Attia,Receptionist,Haram,left,2026-10-11,2026-10-18,active,False,disabled,False
+rec.left2,Mariam Mansour,Receptionist,Haram,left,2026-10-03,2026-10-04,active,False,disabled,False
+rec.left3,Mahmoud Eid,Receptionist,Haram,left,2026-10-15,2026-10-21,active,False,disabled,False
+fin.left4,Ahmed Shaker,Finance Officer,Dokki,left,2026-08-05,2026-08-10,active,False,disabled,False
+reception.shared,Shared front-desk login,Receptionist,Dokki,shared account,,2026-12-01,active,False,disabled,False

@@ -1,0 +1,32 @@
+id,rule,description,expected,actual,reason,result
+T01,Rule 1 EMR,"Active doctor, MFA, assigned patient, same clinic reads EMR",ALLOW,ALLOW,rule 1: active + MFA + role + assigned + same clinic,PASS
+T02,Rule 1 EMR,"Active doctor, MFA, patient NOT assigned",DENY,DENY,patient not assigned to this user,PASS
+T03,Rule 1 EMR,Inactive (left-company) doctor account with correct role and assignment,DENY,DENY,account not active,PASS
+T04,Rule 1 EMR,Doctor without MFA verification,DENY,DENY,MFA not verified,PASS
+T05,Rule 1 EMR,Receptionist (wrong role) tries to read clinical notes,DENY,DENY,role has no permission for this action,PASS
+T06,Rule 1 EMR,Nurse at Haram opens a Dokki patient (different clinic) even though assigned,DENY,DENY,different clinic,PASS
+T07,Rule 1 EMR,Nurse adds vitals for assigned patient at own clinic,ALLOW,ALLOW,rule 1: active + MFA + role + assigned + same clinic,PASS
+T08,Rule 1 EMR,Nurse tries to edit diagnosis (update) of assigned patient,DENY,DENY,role has no permission for this action,PASS
+T09,Break-glass,Doctor emergency read of unassigned patient with reason and MFA,ALLOW,ALLOW,break-glass emergency read; alert raised and logged,PASS
+T10,Break-glass,Same emergency read but no reason entered,DENY,DENY,patient not assigned to this user,PASS
+T11,Rule 2 Lab,Technician enters a new unvalidated result,ALLOW,ALLOW,rule 2: technician may enter or edit until validated,PASS
+T12,Rule 2 Lab,Technician edits a result that is already validated,DENY,DENY,validated results are locked,PASS
+T13,Rule 2 Lab,Technician validates own entry (four-eyes rule),DENY,DENY,four-eyes: cannot validate own entry,PASS
+T14,Rule 2 Lab,Second technician validates colleague's entry,ALLOW,ALLOW,rule 2: second technician validates,PASS
+T15,Rule 2 Lab,Receptionist tries to create a lab result,DENY,DENY,role has no permission for this action,PASS
+T16,Rule 2 Lab,Doctor tries to edit a lab result,DENY,DENY,role has no permission for this action,PASS
+T17,Rule 3 Admin,"IT admin, MFA, VPN, approved ticket changes settings",ALLOW,ALLOW,rule 3: active + MFA + IT role + trusted network + ticket,PASS
+T18,Rule 3 Admin,IT admin from public internet (no VPN),DENY,DENY,admin access only from clinic network or VPN,PASS
+T19,Rule 3 Admin,IT admin on clinic LAN but no approved ticket,DENY,DENY,no approved change ticket,PASS
+T20,Rule 3 Admin,IT admin without MFA,DENY,DENY,MFA not verified,PASS
+T21,Rule 3 Admin,IT admin tries to read clinical notes (separation of duties),DENY,DENY,role has no permission for this action,PASS
+T22,Rule 3 Admin,IT admin restores a backup with approved ticket from clinic LAN,ALLOW,ALLOW,rule 3: active + MFA + IT role + trusted network + ticket,PASS
+T23,Rule 4 Refund,Finance officer approves refund EGP 900,ALLOW,ALLOW,rule 4: within limit or second approval,PASS
+T24,Rule 4 Refund,"Finance officer approves refund EGP 4,000 without second approver",DENY,DENY,"refund above EGP 1,500 needs Clinic Manager approval",PASS
+T25,Rule 4 Refund,"Finance officer approves refund EGP 4,000 with Clinic Manager approval",ALLOW,ALLOW,rule 4: within limit or second approval,PASS
+T26,Matrix,Receptionist creates an appointment at own clinic,ALLOW,ALLOW,matrix permission,PASS
+T27,Matrix,Finance officer tries to read lab results,DENY,DENY,role has no permission for this action,PASS
+T28,Matrix,Receptionist tries to open admin settings,DENY,DENY,role has no permission for this action,PASS
+T29,Rule 5 Export,"Receptionist exports 1,340 patient records (the stolen-account scenario)",DENY,DENY,role has no permission for this action,PASS
+T30,Rule 5 Export,Clinic manager with MFA exports 120 records for an insurer audit,ALLOW,ALLOW,rule 5: bulk export by clinic manager with MFA,PASS
+T31,Rule 5 Export,Clinic manager without MFA tries the same export,DENY,DENY,MFA not verified,PASS
